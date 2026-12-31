@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Godfall: Last Guardians</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="hud">
+  <div class="bars">
+    <b id="who"></b>
+    <div class="bar"><i id="hp"></i></div>
+    <div class="bar en"><i id="en"></i></div>
+  </div>
+  <p id="goal"></p>
+  <div id="boss" hidden><b>Vorgath, the Iron Tyrant</b><div class="bar"><i id="bhp"></i></div></div>
+</div>
+<div id="menu">
+  <h1>Godfall</h1>
+  <p id="msg">Last Guardians. Hero kenek thoranna.</p>
+  <div id="heroes">
+    <button data-h="0">Astra: piyabana blaster</button>
+    <button data-h="1">Torvan: akunu warrior</button>
+    <button data-h="2">Brakk: yodhaya</button>
+  </div>
+  <button id="resume" hidden>Digatama sellam karanna</button>
+  <small>WASD move · Mouse camera · Left click attack · Right click aim · F heavy · Q special · Space jump / fly · Shift sprint · Esc pause</small>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
